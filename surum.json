@@ -1,7 +1,7 @@
 {
   "bicim": 1,
-  "surum": "1.1.6",
-  "yayin_notu": "Güncelleme denetimi: Duru TTS yeni sürüm ve yeni ses paketi çıkınca haber veriyor. \"GitHub\" artık \"git hab\" okunuyor. Karşılama penceresi ve Beni Oku Ayşe ile Zeynep'i anlatıyor.",
-  "indirme_sayfasi": "https://github.com/nebikaban/duru-tts-sesler/releases",
+  "surum": "2.0",
+  "yayin_notu": "Ayşe ve Zeynep: iki yeni Türkçe yapay zekâ sesi, ayrı ayrı eklenip kaldırılabilir. Ema, Ayşe ve Zeynep Yelda'yla tutarlı hızda okur. Okuma düzeltmeleri ve güncelleme denetimi.",
+  "indirme_sayfasi": "https://github.com/nebikaban/duru-tts-sesler/releases/tag/duru-tts-2.0",
   "en_dusuk_macos": "15.0"
 }
