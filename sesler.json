@@ -1,0 +1,18 @@
+{
+  "bicim": 1,
+  "paketler": [
+    {
+      "ad": "seslen",
+      "gorunen": "Ayşe ve Zeynep (yapay zekâ)",
+      "surum": "0.3.16-coreml.2",
+      "adres": "https://github.com/nebikaban/duru-tts-sesler/releases/download/seslen-0.3.16-coreml.2/seslen-0.3.16-coreml.2.zip",
+      "boyut": 301316012,
+      "sha256": "a6652119bd42321feebcc40a2e46f95b442d281c175606209e9f1053febefbd0",
+      "acik_boyut": 325800748,
+      "paket_bicimi": 1,
+      "en_dusuk_duru": "1.1.5",
+      "lisans": "CC BY-SA 4.0",
+      "atif": "Seslen TTS, Mehmet Veysel Delibaş, CC BY-SA 4.0; Core ML'ye çevrildi"
+    }
+  ]
+}
