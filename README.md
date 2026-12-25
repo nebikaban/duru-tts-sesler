@@ -20,3 +20,6 @@ dolandırıcılık ve dezenformasyon için kullanmak yasaktır.
 
 - `sesler.json`: paket kataloğu (ad, görünen ad, sürüm, indirme adresi, boyut, SHA-256, gereken en düşük Duru TTS sürümü).
 - Paketler, bu deponun **Sürümler (Releases)** bölümünde zip dosyası olarak durur.
+- `surum.json`: Duru TTS'in en son sürümü, kısa yayın notu, indirme sayfası ve gereken en düşük macOS sürümü. Duru TTS
+  güncelleme denetiminde (açılışta günde en çok bir kez ya da Duru TTS > Güncellemeleri Denetle…) bu dosyayı okur;
+  kendiliğinden bir şey indirmez ya da kurmaz.
