@@ -1,10 +1,10 @@
 {
   "bicim": 1,
-  "surum": "2.2",
-  "yayin_notu": "Duru TTS artık Apple onaylı (Developer ID ile imzalı ve onaylı); \"İndir ve Kur\" yalnız geliştiricinin imzasını taşıyan sürümü kurar; \"3. kat\" ve \"14:05\" doğru okunur. ÖNEMLİ, bir kez: kurmadan önce VoiceOver sesini rotordan başka bir sese (örneğin Yelda) alın. Kurulumdan sonra macOS \"Duru TTS: Ema\" ve \"Duru TTS: Ayşe ve Zeynep\" için \"önceden açılmış sürümlerinden farklı\" diye iki kez sorar; ikisinde de \"Yine de Aç\"a basın. Yanıtlayana kadar bu sesler konuşmaz.",
-  "indirme_sayfasi": "https://github.com/nebikaban/duru-tts-sesler/releases/tag/duru-tts-2.2",
+  "surum": "2.1",
+  "yayin_notu": "İndir ve Kur: Duru TTS bundan sonraki sürümleri kendisi indirip doğrular ve onayınızla kurar. macOS ilk açılışta Duru TTS'i engellerse ne yapacağınız Beni Oku'da ve sürüm sayfasında VoiceOver için adım adım anlatılıyor.",
+  "indirme_sayfasi": "https://github.com/nebikaban/duru-tts-sesler/releases/tag/duru-tts-2.1",
   "en_dusuk_macos": "15.0",
-  "dmg_adresi": "https://github.com/nebikaban/duru-tts-sesler/releases/download/duru-tts-2.2/Duru.TTS.2.2.dmg",
-  "dmg_boyut": 88065763,
-  "dmg_sha256": "1a3d1e89299878a6677443d93c496ad1eb339f07c311a47dbc160e8be2390ef3"
+  "dmg_adresi": "https://github.com/nebikaban/duru-tts-sesler/releases/download/duru-tts-2.1/Duru.TTS.2.1.dmg",
+  "dmg_boyut": 88103819,
+  "dmg_sha256": "990b9b589156522d4daa7ae8062e25885fd848991d278c8241f5d10317f29438"
 }
