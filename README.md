@@ -26,7 +26,7 @@ dolandırıcılık ve dezenformasyon için kullanmak yasaktır.
   "İndir ve Kur" görünür; Duru TTS DMG'yi indirir, boyutunu, SHA-256 özetini ve imzasını doğrular, onayınızla kurar.
   2.2'den beri yalnız Duru TTS geliştiricisinin Developer ID imzasını (Ekip Kimliği T7293M54CB) taşıyan sürümü kurar.
   Siz basmadan hiçbir şey indirilmez ya da kurulmaz. Eski sürümler bu alanları görmezden gelir.
-- Duru TTS'in kendisi (DMG) de bu deponun Sürümler bölümündedir (ör. `duru-tts-2.2`). Kaynak kodu burada yoktur.
+- Duru TTS'in kendisi (DMG) de bu deponun Sürümler bölümündedir (ör. `duru-tts-2.2.1`). Kaynak kodu burada yoktur.
 
 # Duru TTS'i kurmak
 
@@ -36,7 +36,7 @@ Command-C, Shift-Command-A ile Uygulamalar, Command-V; soru gelirse "Değiştir"
 
 ## İlk açılış
 
-Duru TTS 2.2'den beri Apple onaylıdır (Developer ID ile imzalı ve Apple tarafından onaylı). İlk açılışta macOS "internetten
+Duru TTS 2.2.1'den beri Apple onaylıdır (2.2'yi Finder ile kopyalayınca "hasar görmüş" deniyordu; 2.2.1'i kullanın) (Developer ID ile imzalı ve Apple tarafından onaylı). İlk açılışta macOS "internetten
 indirildi" diye sorarsa **Aç**'a basın. Terminal komutu ya da "Yine de Aç" gerekmez. Bunu yalnız bir kez görürsünüz; sonraki
 sürümleri Duru TTS "İndir ve Kur" ile kendisi kurar.
 
