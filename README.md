@@ -24,43 +24,28 @@ dolandırıcılık ve dezenformasyon için kullanmak yasaktır.
   güncelleme denetiminde (açılışta günde en çok bir kez ya da Duru TTS > Güncellemeleri Denetle…) bu dosyayı okur.
   2.1'den beri isteğe bağlı `dmg_adresi`, `dmg_boyut` ve `dmg_sha256` alanları da var: üçü de varsa güncelleme penceresinde
   "İndir ve Kur" görünür; Duru TTS DMG'yi indirir, boyutunu, SHA-256 özetini ve imzasını doğrular, onayınızla kurar.
+  2.2'den beri yalnız Duru TTS geliştiricisinin Developer ID imzasını (Ekip Kimliği T7293M54CB) taşıyan sürümü kurar.
   Siz basmadan hiçbir şey indirilmez ya da kurulmaz. Eski sürümler bu alanları görmezden gelir.
-- Duru TTS'in kendisi (DMG) de bu deponun Sürümler bölümündedir (ör. `duru-tts-2.1`). Kaynak kodu burada yoktur.
+- Duru TTS'in kendisi (DMG) de bu deponun Sürümler bölümündedir (ör. `duru-tts-2.2`). Kaynak kodu burada yoktur.
 
 # Duru TTS'i kurmak
 
 DMG'yi Sürümler bölümünden indirin (en son: <https://github.com/nebikaban/duru-tts-sesler/releases/latest>). Kurmadan önce
-VoiceOver sesini başka bir sese alın (rotordan); Duru TTS'i Uygulamalar klasörüne kopyalayıp oradan açın.
+VoiceOver sesini başka bir sese alın (rotordan); Duru TTS'i Uygulamalar klasörüne kopyalayın (DMG'de Duru TTS'i seçip
+Command-C, Shift-Command-A ile Uygulamalar, Command-V; soru gelirse "Değiştir") ve oradan açın.
 
-## İlk açılış: macOS Duru TTS'i engellerse
+## İlk açılış
 
-Duru TTS Apple'a ücretli geliştirici hesabıyla onaylatılmadığı için (ad hoc imzalı) macOS ilk açılışta şu uyarıyı gösterebilir:
-**"“Duru TTS.app” Açılmadı. Apple, “Duru TTS.app” öğesinin Mac’inize zarar verebilecek veya gizliliğinizi ihlal edebilecek bir kötü amaçlı yazılım içermediğini doğrulayamadı."**
-Düğmeler yalnız **"Çöp Sepeti’ne Taşı"** ve **"Bitti"**dir. "Çöp Sepeti’ne Taşı"ya basmayın; **"Bitti"**ye basın. Finder'da sağ tıklayıp (VoiceOver'da VO-Shift-M) "Aç" demek macOS 15'ten beri işe yaramaz; aynı uyarı gelir.
+Duru TTS 2.2'den beri Apple onaylıdır (Developer ID ile imzalı ve Apple tarafından onaylı). İlk açılışta macOS "internetten
+indirildi" diye sorarsa **Aç**'a basın. Terminal komutu ya da "Yine de Aç" gerekmez. Bunu yalnız bir kez görürsünüz; sonraki
+sürümleri Duru TTS "İndir ve Kur" ile kendisi kurar.
 
-Bunu yalnız bir kez yaparsınız: 2.1'den sonraki sürümleri Duru TTS "İndir ve Kur" ile kendisi kurar ve onları macOS engellemez.
+## 2.1 ya da daha eski bir sürümden 2.2'ye geçerken (bir kez)
 
-### Yol 1 (önerilen): Terminal'de tek satır
-
-Her zaman çalışır, parola istemez. Yalnız Duru TTS'ten "internetten indirildi" işaretini kaldırır; başka hiçbir ayarı değiştirmez.
-
-```
-xattr -dr com.apple.quarantine "/Applications/Duru TTS.app"
-```
-
-1. Önce Duru TTS'i Uygulamalar klasörüne kopyalayın (DMG'de Duru TTS'i seçip Command-C, Shift-Command-A ile Uygulamalar, Command-V; soru gelirse "Değiştir").
-2. Satırı kopyalayın. GitHub'da: VoiceOver ile yukarıdaki kod kutusuna gidin ve kutunun hemen yanındaki "Kopyala" (Copy) düğmesine basın. DMG'deki Beni Oku'da: satıra gidin, Command-Sol ok, Shift-Command-Sağ ok, Command-C.
-3. Terminal'i açın: Command-Boşluk, "Terminal" yazın, Return.
-4. Command-V, sonra Return. Terminal hiçbir şey yazmazsa iş tamamdır.
-5. Terminal'den çıkın (Command-Q) ve Duru TTS'i Uygulamalar'dan normal biçimde açın.
-
-### Yol 2: "Yine de Aç"
-
-Bu düğme yalnız en son engellenen öğe için görünür; arada başka indirilmiş bir şey açarsanız ya da Duru TTS'i disk görüntüsünün içinden açtıysanız kaybolabilir.
-
-1. Duru TTS'i **Uygulamalar klasöründen** açın (DMG'nin içinden değil). Uyarı gelince **Bitti**.
-2. Apple menüsü > Sistem Ayarları… > soldaki listede **Gizlilik ve Güvenlik**.
-3. Sağdaki sayfa uzundur; aradığınız yer en alta yakındır. VoiceOver'da **VO-Command-H** ile **"Güvenlik"** başlığına gidin. Altında önce "Şuradan uygulamalara izin ver" açılır menüsü, hemen ardından **"“Duru TTS.app”, Mac’inizi korumak için engellendi."** metni ve **"Yine de Aç"** düğmesi gelir.
-4. **Yine de Aç**, istenirse parola ya da Touch ID. Duru TTS'i yeniden açın; macOS bir kez daha sorarsa yine **Yine de Aç**.
-
-"Güvenlik" başlığının altında Duru TTS'i anan satır yoksa 1. adımı yineleyin ya da Yol 1'i kullanın.
+Güncelleme: Duru TTS > Güncellemeleri Denetle… > "İndir ve Kur" (2.1) ya da DMG'den elle kurulum. 2.2 ilk Apple imzalı sürüm
+olduğu için, kurulumdan hemen sonra macOS iki kez sorar:
+**"“Duru TTS: Ema”, önceden açılmış sürümlerinden farklı. Onu açmak istediğinizden emin misiniz?"** ve aynısı
+**"“Duru TTS: Ayşe ve Zeynep”"** için. Düğmeler **Açma** ve **Yine de Aç**. İkisinde de **Yine de Aç**'a basın: seslerin eski
+sürümden kalan kendi verilerini kullanmasına izin verir ve yalnız bir kez sorulur. Yanıtlanana kadar Ema, Ayşe ve Zeynep
+konuşmaz; bu yüzden güncellemeden önce VoiceOver sesini rotordan başka bir sese (örneğin Yelda) alın. İlk kez kuranlara bu
+soru gelmez.
